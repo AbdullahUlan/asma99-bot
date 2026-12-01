@@ -1,0 +1,26 @@
+name: Full bot build
+on:
+  push:
+    branches: [restore-asma99-review]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    services:
+      postgres:
+        image: postgres:16
+        env:
+          POSTGRES_PASSWORD: test
+          POSTGRES_DB: asma
+        ports: ['5432:5432']
+        options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker build -t asma99-test .
+      - run: |
+          docker run --rm --network host -e PGPASSWORD=test postgres:16 psql -h localhost -U postgres -d asma -v ON_ERROR_STOP=1 -c 'CREATE TABLE progress(user_id BIGINT PRIMARY KEY, position INTEGER NOT NULL); INSERT INTO progress VALUES (1,5);'
+          docker run --rm --network host --entrypoint goose asma99-test -dir ./migrations postgres 'postgres://postgres:test@localhost:5432/asma?sslmode=disable' up
+          docker run --rm --network host --entrypoint goose asma99-test -dir ./migrations postgres 'postgres://postgres:test@localhost:5432/asma?sslmode=disable' up
+          test "$(docker run --rm --network host -e PGPASSWORD=test postgres:16 psql -h localhost -U postgres -d asma -Atc 'SELECT position FROM progress WHERE user_id=1')" = 5

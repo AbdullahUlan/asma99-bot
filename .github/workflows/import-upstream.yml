@@ -1,7 +1,5 @@
 name: Import full original source
 on:
-  push:
-    branches: [restore-asma99-review]
   workflow_dispatch:
 permissions:
   contents: write

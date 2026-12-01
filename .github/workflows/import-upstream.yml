@@ -2,7 +2,6 @@ name: Import full original source
 on:
   push:
     branches: [restore-asma99-review]
-    paths: ['.github/workflows/import-upstream.yml']
   workflow_dispatch:
 permissions:
   contents: write
@@ -27,7 +26,9 @@ jobs:
           from pathlib import Path
           p=Path("Dockerfile")
           s=p.read_text()
-          start=s.index("RUN go mod download github.com/")
+          start=s.find("RUN go mod download github.com/")
+          if start < 0:
+              raise SystemExit(0)
           end=s.index("RUN go mod download &&",start)
           s=s[:start]+"COPY go.mod go.sum ./\nRUN go mod download\nCOPY . .\n"+s[end:]
           p.write_text(s)

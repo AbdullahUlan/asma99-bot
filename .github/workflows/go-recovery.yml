@@ -18,6 +18,23 @@ jobs:
         options: --health-cmd pg_isready --health-interval 5s --health-timeout 5s --health-retries 10
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.25.1'
+      - run: go test ./...
+      - name: Check all 99 bundled audio files
+        run: |
+          python3 - <<'PY'
+          import json
+          from pathlib import Path
+          names = json.loads(Path('assets/data/names.json').read_text())['names']
+          assert len(names) == 99
+          assert {n['number'] for n in names} == set(range(1,100))
+          assert len({n['audio'] for n in names}) == 99
+          for n in names:
+              p = Path('assets/audio') / n['audio']
+              assert p.is_file() and p.stat().st_size > 0, p
+          PY
       - run: docker build -t asma99-test .
       - run: |
           docker run --rm --network host -e PGPASSWORD=test postgres:16 psql -h localhost -U postgres -d asma -v ON_ERROR_STOP=1 -c 'CREATE TABLE progress(user_id BIGINT PRIMARY KEY, position INTEGER NOT NULL); INSERT INTO progress VALUES (1,5);'

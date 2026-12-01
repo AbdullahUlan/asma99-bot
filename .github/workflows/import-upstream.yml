@@ -1,0 +1,47 @@
+name: Import full original source
+on:
+  push:
+    branches: [restore-asma99-review]
+    paths: ['.github/workflows/import-upstream.yml']
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  import:
+    if: github.ref == 'refs/heads/restore-asma99-review'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Import exact upstream archive
+        shell: bash
+        run: |
+          set -euo pipefail
+          curl --fail --location --retry 3 https://proxy.golang.org/github.com/aliskhannn/asma-ul-husna-bot/@v/v1.0.1.zip -o /tmp/upstream.zip
+          echo '04f0ffd9d676721c9390547352f619b4e803951712705803e151f8ab630dc8f4  /tmp/upstream.zip' | sha256sum -c -
+          unzip -q /tmp/upstream.zip -d /tmp/upstream
+          cp -a /tmp/upstream/github.com/aliskhannn/asma-ul-husna-bot@v1.0.1/. .
+          git checkout HEAD -- Dockerfile entrypoint.sh .gitignore
+          mkdir -p config
+          printf 'env: "production"\nnames_json_path: "assets/data/names.json"\ndatabase:\n  max_connections: 5\n  max_conn_lifetime: "30s"\n' > config/config.yml
+          python - <<'PY'
+          from pathlib import Path
+          p=Path("Dockerfile")
+          s=p.read_text()
+          start=s.index("RUN go mod download github.com/")
+          end=s.index("RUN go mod download &&",start)
+          s=s[:start]+"COPY go.mod go.sum ./\nRUN go mod download\nCOPY . .\n"+s[end:]
+          p.write_text(s)
+          PY
+          test "$(find assets/audio -name '*.mp3' | wc -l)" -eq 99
+          test -f LICENSE
+          git rm -f --ignore-unmatch bot.py requirements.txt tests/test_baseline.py .github/workflows/recovery-tests.yml
+          git add -A
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git diff --cached --quiet || git commit -m 'Import complete pinned Go bot v1.0.1'
+          git push origin HEAD:restore-asma99-review
+      - uses: actions/setup-go@v5
+        with:
+          go-version: '1.25.1'
+      - run: go test ./...
+      - run: docker build -t asma99-test .

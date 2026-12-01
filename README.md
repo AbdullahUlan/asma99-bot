@@ -58,3 +58,7 @@ Original author: Aliskhan Khutiev. Original copyright and MIT license are retain
 ## License
 
 This project is licensed under the MIT License. See `LICENSE` for details.
+
+The original source code and Asma 99 code modifications are licensed under MIT. This statement does not grant rights to third-party audio or other third-party materials whose licensing has not been verified.
+
+Исходный код и доработки проекта «Асма 99» распространяются по лицензии MIT. Это разрешение не распространяется на сторонние аудиозаписи и другие сторонние материалы, права на которые не подтверждены.

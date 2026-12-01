@@ -1,0 +1,5 @@
+# Recovered upstream — review only
+User supplied v1.0.1.zip, module github.com/aliskhannn/asma-ul-husna-bot, MIT code license. It contains 99 numbered Russian/Arabic records, 99 corresponding MP3s, Go quiz, daily plan, reminders and eight PostgreSQL migrations. Structural checks passed; religious accuracy and audio rights are not established.
+Sources for review: Quran 7:180, 59:22–24; Sahih al-Bukhari 6410; Sahih Muslim 2677; Jami at-Tirmidhi 3507 (enumeration has disputed authenticity; not a verified canonical list). Each record needs independent evidence and review of Arabic, Russian meaning and audio. Do not publish pending records.
+Existing Python progress(user_id,position) must be retained; upstream user_progress is per-name SRS, not equivalent. Never infer mastery from legacy position. Do not run upstream migrations on production before isolated PostgreSQL testing. Upstream expects TELEGRAM_API_TOKEN whereas current Python uses BOT_TOKEN.
+Local Go 1.23.2 cannot build upstream requiring 1.25.1; toolchain download blocked. No integration test passed yet. Do not merge or deploy.

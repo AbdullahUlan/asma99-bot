@@ -1,0 +1,5 @@
+env: "production"
+names_json_path: "assets/data/names.json"
+database:
+  max_connections: 5
+  max_conn_lifetime: "30s"

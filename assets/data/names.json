@@ -2,803 +2,1001 @@
   "names": [
     {
       "number": 1,
-      "name": "\u0627\u0644\u0631\u064e\u0651\u062d\u0652\u0645\u064e\u0646\u064f",
+      "name": "الرَّحْمَنُ",
       "transliteration": "Ар-Рахман",
-      "translation": "Милостивый",
-      "meaning": "Тот, кто милостив ко всем творениям в этом мире.",
-      "audio": "rahman.mp3"
+      "translation": "Всемилостивый",
+      "meaning": "Обладает всеобъемлющей милостью.",
+      "audio": "rahman.mp3",
+      "review_source": "7:156;59:22",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 2,
-      "name": "\u0627\u0644\u0631\u064e\u0651\u062d\u0650\u064a\u0645\u064f",
+      "name": "الرَّحِيمُ",
       "transliteration": "Ар-Рахим",
       "translation": "Милосердный",
-      "meaning": "Тот, кто особенно милосерден к верующим в загробной жизни.",
-      "audio": "rahim.mp3"
+      "meaning": "Обладает милостью и проявляет её к Своим рабам.",
+      "audio": "rahim.mp3",
+      "review_source": "1:3;33:43",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 3,
-      "name": "\u0627\u0644\u0652\u0645\u064e\u0644\u0650\u0643\u064f",
+      "name": "الْمَلِكُ",
       "transliteration": "Аль-Малик",
-      "translation": "Царь",
-      "meaning": "Абсолютный правитель всего, Владыка Судного дня.",
-      "audio": "malik.mp3"
+      "translation": "Владыка",
+      "meaning": "Ему принадлежит вся власть.",
+      "audio": "malik.mp3",
+      "review_source": "59:23",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 4,
-      "name": "\u0627\u0644\u0652\u0642\u064f\u062f\u064f\u0651\u0648\u0633\u064f",
+      "name": "الْقُدُّوسُ",
       "transliteration": "Аль-Куддус",
-      "translation": "Святой",
-      "meaning": "Тот, кто свободен от любых недостатков и несовершенств.",
-      "audio": "quddus.mp3"
+      "translation": "Пречистый",
+      "meaning": "Свободен от всякого недостатка.",
+      "audio": "quddus.mp3",
+      "review_source": "59:23",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 5,
-      "name": "\u0627\u0644\u0633\u064e\u0651\u0644\u0627\u064e\u0645\u064f",
+      "name": "السَّلاَمُ",
       "transliteration": "Ас-Салам",
-      "translation": "Миротворящий",
-      "meaning": "Тот, кто безупречен и дарует мир и безопасность.",
-      "audio": "salam.mp3"
+      "translation": "Дарующий мир",
+      "meaning": "Свободен от недостатков и дарует безопасность.",
+      "audio": "salam.mp3",
+      "review_source": "59:23",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 6,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u0624\u0652\u0645\u0650\u0646\u064f",
+      "name": "الْمُؤْمِنُ",
       "transliteration": "Аль-Мумин",
-      "translation": "Оберегающий",
-      "meaning": "Тот, кто дарует безопасность и подтверждает истину.",
-      "audio": "mumin.mp3"
+      "translation": "Дарующий безопасность",
+      "meaning": "Дарует безопасность и подтверждает истину.",
+      "audio": "mumin.mp3",
+      "review_source": "59:23",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 7,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u0647\u064e\u064a\u0652\u0645\u0650\u0646\u064f",
+      "name": "الْمُهَيْمِنُ",
       "transliteration": "Аль-Мухаймин",
-      "translation": "Хранитель",
-      "meaning": "Тот, кто наблюдает, охраняет и защищает все.",
-      "audio": "muhaimin.mp3"
+      "translation": "Блюститель",
+      "meaning": "Наблюдает за творениями и хранит их.",
+      "audio": "muhaimin.mp3",
+      "review_source": "59:23",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 8,
-      "name": "\u0627\u0644\u0652\u0639\u064e\u0632\u0650\u064a\u0632\u064f",
+      "name": "الْعَزِيزُ",
       "transliteration": "Аль-Азиз",
       "translation": "Могущественный",
-      "meaning": "Тот, кто всемогущ и непобедим.",
-      "audio": "aziz.mp3"
+      "meaning": "Обладает непреодолимым могуществом.",
+      "audio": "aziz.mp3",
+      "review_source": "59:23",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 9,
-      "name": "\u0627\u0644\u0652\u062c\u064e\u0628\u064e\u0651\u0627\u0631\u064f",
+      "name": "الْجَبَّارُ",
       "transliteration": "Аль-Джаббар",
-      "translation": "Могучий",
-      "meaning": "Тот, кто навязывает Свою волю и исправляет состояние творения.",
-      "audio": "jabbar.mp3"
+      "translation": "Всеподчиняющий",
+      "meaning": "Всё подчинено Его власти; Он восполняет нужды творений.",
+      "audio": "jabbar.mp3",
+      "review_source": "59:23",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 10,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u062a\u064e\u0643\u064e\u0628\u0650\u0651\u0631\u064f",
+      "name": "الْمُتَكَبِّرُ",
       "transliteration": "Аль-Мутакаббир",
-      "translation": "Превознесенный",
-      "meaning": "Тот, кто выше всего и кому принадлежит все величие.",
-      "audio": "mutakabbir.mp3"
+      "translation": "Обладатель величия",
+      "meaning": "Ему принадлежит совершенное величие.",
+      "audio": "mutakabbir.mp3",
+      "review_source": "59:23",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 11,
-      "name": "\u0627\u0644\u0652\u062e\u064e\u0627\u0644\u0650\u0642\u064f",
+      "name": "الْخَالِقُ",
       "transliteration": "Аль-Халик",
       "translation": "Творец",
-      "meaning": "Тот, кто создает все из ничего.",
-      "audio": "khaliq.mp3"
+      "meaning": "Создаёт всё сущее.",
+      "audio": "khaliq.mp3",
+      "review_source": "59:24",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 12,
-      "name": "\u0627\u0644\u0652\u0628\u064e\u0627\u0631\u0650\u0626\u064f",
+      "name": "الْبَارِئُ",
       "transliteration": "Аль-Бари",
       "translation": "Создатель",
-      "meaning": "Тот, кто создает гармонично и без предшествующего образца.",
-      "audio": "bari.mp3"
+      "meaning": "Даёт творениям бытие согласно Своему предопределению.",
+      "audio": "bari.mp3",
+      "review_source": "59:24",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 13,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u0635\u064e\u0648\u0650\u0651\u0631\u064f",
+      "name": "الْمُصَوِّرُ",
       "transliteration": "Аль-Мусаввир",
-      "translation": "Формирующий",
-      "meaning": "Тот, кто придает форму и облик каждому творению.",
-      "audio": "musawwir.mp3"
+      "translation": "Придающий облик",
+      "meaning": "Придаёт творениям их облик.",
+      "audio": "musawwir.mp3",
+      "review_source": "59:24",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 14,
-      "name": "\u0627\u0644\u0652\u063a\u064e\u0641\u064e\u0651\u0627\u0631\u064f",
+      "name": "الْغَفَّارُ",
       "transliteration": "Аль-Гаффар",
-      "translation": "Прощающий",
-      "meaning": "Тот, кто много прощает и скрывает грехи.",
-      "audio": "ghaffar.mp3"
+      "translation": "Многопрощающий",
+      "meaning": "Многократно прощает грехи по Своей воле.",
+      "audio": "ghaffar.mp3",
+      "review_source": "20:82",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 15,
-      "name": "\u0627\u0644\u0652\u0642\u064e\u0647\u064e\u0651\u0627\u0631\u064f",
+      "name": "الْقَهَّارُ",
       "transliteration": "Аль-Каххар",
-      "translation": "Господствующий",
-      "meaning": "Тот, кто побеждает все и кому все подчиняется.",
-      "audio": "qahhar.mp3"
+      "translation": "Всепокоряющий",
+      "meaning": "Всё находится под Его властью.",
+      "audio": "qahhar.mp3",
+      "review_source": "13:16",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 16,
-      "name": "\u0627\u0644\u0652\u0648\u064e\u0647\u064e\u0651\u0627\u0628\u064f",
+      "name": "الْوَهَّابُ",
       "transliteration": "Аль-Ваххаб",
       "translation": "Дарующий",
-      "meaning": "Тот, кто дает обильно, не ожидая ничего взамен.",
-      "audio": "wahhab.mp3"
+      "meaning": "Щедро одаряет без нужды в воздаянии.",
+      "audio": "wahhab.mp3",
+      "review_source": "3:8",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 17,
-      "name": "\u0627\u0644\u0631\u064e\u0651\u0632\u064e\u0651\u0627\u0642\u064f",
+      "name": "الرَّزَّاقُ",
       "transliteration": "Ар-Раззак",
-      "translation": "Дающий удел",
-      "meaning": "Тот, кто обеспечивает пропитание всем творениям.",
-      "audio": "razzaq.mp3"
+      "translation": "Дарующий удел",
+      "meaning": "Обеспечивает творения уделом.",
+      "audio": "razzaq.mp3",
+      "review_source": "51:58",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 18,
-      "name": "\u0627\u0644\u0652\u0641\u064e\u062a\u064e\u0651\u0627\u062d\u064f",
+      "name": "الْفَتَّاحُ",
       "transliteration": "Аль-Фаттах",
-      "translation": "Открывающий",
-      "meaning": "Тот, кто открывает врата милости и решает все проблемы.",
-      "audio": "fattah.mp3"
+      "translation": "Открывающий и Судящий",
+      "meaning": "Открывает блага и судит между рабами по истине.",
+      "audio": "fattah.mp3",
+      "review_source": "34:26",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 19,
-      "name": "\u0627\u064e\u0644\u0652\u0639\u064e\u0644\u0650\u064a\u0652\u0645\u064f",
+      "name": "اَلْعَلِيْمُ",
       "transliteration": "Аль-Алим",
       "translation": "Всезнающий",
-      "meaning": "Тот, кто знает все, скрытое и явное.",
-      "audio": "alim.mp3"
+      "meaning": "Знает явное и сокрытое.",
+      "audio": "alim.mp3",
+      "review_source": "2:29",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 20,
-      "name": "\u0627\u0644\u0652\u0642\u064e\u0627\u0628\u0650\u0636\u064f",
+      "name": "الْقَابِضُ",
       "transliteration": "Аль-Кабид",
-      "translation": "Сжимающий",
-      "meaning": "Тот, кто ограничивает удел и забирает души.",
-      "audio": "qabid.mp3"
+      "translation": "Удерживающий",
+      "meaning": "Ограничивает удел по Своей мудрости.",
+      "audio": "qabid.mp3",
+      "review_source": "2:245;Абу Дауд 3451",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 21,
-      "name": "\u0627\u0644\u0652\u0628\u064e\u0627\u0633\u0650\u0637\u064f",
+      "name": "الْبَاسِطُ",
       "transliteration": "Аль-Басит",
       "translation": "Расширяющий",
-      "meaning": "Тот, кто дает обильный удел и продлевает жизнь.",
-      "audio": "basit.mp3"
+      "meaning": "Расширяет удел по Своей мудрости.",
+      "audio": "basit.mp3",
+      "review_source": "2:245;Абу Дауд 3451",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 22,
-      "name": "\u0627\u0644\u0652\u062e\u064e\u0627\u0641\u0650\u0636\u064f",
+      "name": "الْخَافِضُ",
       "transliteration": "Аль-Хафид",
-      "translation": "Унижающий",
-      "meaning": "Тот, кто унижает неверующих и высокомерных.",
-      "audio": "khafid.mp3"
+      "translation": "Понижающий",
+      "meaning": "Понижает кого пожелает по Своей мудрости.",
+      "audio": "khafid.mp3",
+      "review_source": "Муслим 179 (действие)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 23,
-      "name": "\u0627\u0644\u0631\u064e\u0651\u0627\u0641\u0650\u0639\u064f",
+      "name": "الرَّافِعُ",
       "transliteration": "Ар-Рафи",
       "translation": "Возвышающий",
-      "meaning": "Тот, кто возвышает верующих и дает им высокие степени.",
-      "audio": "rafi.mp3"
+      "meaning": "Возвышает кого пожелает по Своей мудрости.",
+      "audio": "rafi.mp3",
+      "review_source": "58:11 (действие)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 24,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u0639\u0650\u0632\u064f\u0651",
+      "name": "الْمُعِزُّ",
       "transliteration": "Аль-Муизз",
       "translation": "Дарующий честь",
-      "meaning": "Тот, кто дает честь и власть тому, кому пожелает.",
-      "audio": "muizz.mp3"
+      "meaning": "Дарует честь кому пожелает.",
+      "audio": "muizz.mp3",
+      "review_source": "3:26 (действие)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 25,
-      "name": "\u0627\u0644\u0645\u064f\u0630\u0650\u0644\u064f\u0651",
+      "name": "المُذِلُّ",
       "transliteration": "Аль-Музилл",
-      "translation": "Принижающий",
-      "meaning": "Тот, кто отнимает власть и унижает того, кого пожелает.",
-      "audio": "mudhill.mp3"
+      "translation": "Лишающий чести",
+      "meaning": "Лишает чести кого пожелает.",
+      "audio": "mudhill.mp3",
+      "review_source": "3:26 (действие)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 26,
-      "name": "\u0627\u0644\u0633\u064e\u0651\u0645\u0650\u064a\u0639\u064f",
+      "name": "السَّمِيعُ",
       "transliteration": "Ас-Сами",
       "translation": "Всеслышащий",
-      "meaning": "Тот, кто слышит все, даже самый тихий шепот.",
-      "audio": "sami.mp3"
+      "meaning": "Слышит всё.",
+      "audio": "sami.mp3",
+      "review_source": "42:11",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 27,
-      "name": "\u0627\u0644\u0652\u0628\u064e\u0635\u0650\u064a\u0631\u064f",
+      "name": "الْبَصِيرُ",
       "transliteration": "Аль-Басир",
       "translation": "Всевидящий",
-      "meaning": "Тот, кто видит все, явное и скрытое.",
-      "audio": "basir.mp3"
+      "meaning": "Видит всё.",
+      "audio": "basir.mp3",
+      "review_source": "42:11",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 28,
-      "name": "\u0627\u0644\u0652\u062d\u064e\u0643\u064e\u0645\u064f",
+      "name": "الْحَكَمُ",
       "transliteration": "Аль-Хакам",
       "translation": "Судья",
-      "meaning": "Тот, кто судит справедливо и чье решение окончательно.",
-      "audio": "hakam.mp3"
+      "meaning": "Ему принадлежит окончательное решение.",
+      "audio": "hakam.mp3",
+      "review_source": "6:114;Абу Дауд 4955",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 29,
-      "name": "\u0627\u0644\u0652\u0639\u064e\u062f\u0652\u0644\u064f",
+      "name": "الْعَدْلُ",
       "transliteration": "Аль-Адль",
       "translation": "Справедливый",
-      "meaning": "Тот, кто абсолютно справедлив и никого не притесняет.",
-      "audio": "adl.mp3"
+      "meaning": "Никого не притесняет.",
+      "audio": "adl.mp3",
+      "review_source": "4:40 (смысл)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 30,
-      "name": "\u0627\u0644\u0644\u064e\u0651\u0637\u0650\u064a\u0641\u064f",
+      "name": "اللَّطِيفُ",
       "transliteration": "Аль-Латиф",
-      "translation": "Доброжелательный",
-      "meaning": "Тот, кто добр к рабам и знает мельчайшие детали.",
-      "audio": "latif.mp3"
+      "translation": "Тонко ведающий и благосклонный",
+      "meaning": "Знает сокровенное и проявляет благость к рабам.",
+      "audio": "latif.mp3",
+      "review_source": "6:103;42:19",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 31,
-      "name": "\u0627\u0644\u0652\u062e\u064e\u0628\u0650\u064a\u0631\u064f",
+      "name": "الْخَبِيرُ",
       "transliteration": "Аль-Хабир",
-      "translation": "Сведущий",
-      "meaning": "Тот, кто осведомлен обо всем и от кого ничто не скрыто.",
-      "audio": "khabir.mp3"
+      "translation": "Всеведущий",
+      "meaning": "Знает внутреннюю сущность и обстоятельства всего.",
+      "audio": "khabir.mp3",
+      "review_source": "6:103",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 32,
-      "name": "\u0627\u0644\u0652\u062d\u064e\u0644\u0650\u064a\u0645\u064f",
+      "name": "الْحَلِيمُ",
       "transliteration": "Аль-Халим",
-      "translation": "Сдержанный",
-      "meaning": "Тот, кто не спешит наказывать и терпелив.",
-      "audio": "halim.mp3"
+      "translation": "Снисходительный",
+      "meaning": "Не спешит наказывать за грехи.",
+      "audio": "halim.mp3",
+      "review_source": "2:235",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 33,
-      "name": "\u0627\u0644\u0652\u0639\u064e\u0638\u0650\u064a\u0645\u064f",
+      "name": "الْعَظِيمُ",
       "transliteration": "Аль-Азим",
       "translation": "Великий",
-      "meaning": "Тот, чье величие неизмеримо.",
-      "audio": "azim.mp3"
+      "meaning": "Обладает совершенным величием.",
+      "audio": "azim.mp3",
+      "review_source": "2:255",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 34,
-      "name": "\u0627\u0644\u0652\u063a\u064e\u0641\u064f\u0648\u0631\u064f",
+      "name": "الْغَفُورُ",
       "transliteration": "Аль-Гафур",
-      "translation": "Всепрощающий",
-      "meaning": "Тот, кто прощает грехи и покрывает позор.",
-      "audio": "ghafur.mp3"
+      "translation": "Многопрощающий",
+      "meaning": "Прощает грехи по Своей воле.",
+      "audio": "ghafur.mp3",
+      "review_source": "39:53",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 35,
-      "name": "\u0627\u0644\u0634\u064e\u0651\u0643\u064f\u0648\u0631\u064f",
+      "name": "الشَّكُورُ",
       "transliteration": "Аш-Шакур",
-      "translation": "Благодарный",
-      "meaning": "Тот, кто щедро вознаграждает за малые деяния.",
-      "audio": "shakur.mp3"
+      "translation": "Вознаграждающий за добро",
+      "meaning": "Щедро вознаграждает благие дела.",
+      "audio": "shakur.mp3",
+      "review_source": "35:30",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 36,
-      "name": "\u0627\u0644\u0652\u0639\u064e\u0644\u0650\u064a\u064f\u0651",
+      "name": "الْعَلِيُّ",
       "transliteration": "Аль-Али",
       "translation": "Всевышний",
-      "meaning": "Тот, кто возвышен над всем.",
-      "audio": "ali.mp3"
+      "meaning": "Обладает совершенной возвышенностью.",
+      "audio": "ali.mp3",
+      "review_source": "2:255",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 37,
-      "name": "\u0627\u0644\u0652\u0643\u064e\u0628\u0650\u064a\u0631\u064f",
+      "name": "الْكَبِيرُ",
       "transliteration": "Аль-Кабир",
-      "translation": "Большой",
-      "meaning": "Тот, кто больше всего, что можно вообразить.",
-      "audio": "kabir.mp3"
+      "translation": "Превеликий",
+      "meaning": "Ему принадлежит абсолютное величие.",
+      "audio": "kabir.mp3",
+      "review_source": "13:9",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 38,
-      "name": "\u0627\u0644\u0652\u062d\u064e\u0641\u0650\u064a\u0638\u064f",
+      "name": "الْحَفِيظُ",
       "transliteration": "Аль-Хафиз",
-      "translation": "Хранитель",
-      "meaning": "Тот, кто защищает и сохраняет все.",
-      "audio": "hafiz.mp3"
+      "translation": "Хранящий",
+      "meaning": "Хранит всё и ведает деяниями творений.",
+      "audio": "hafiz.mp3",
+      "review_source": "11:57",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 39,
-      "name": "\u0627\u0644\u0645\u064f\u0642\u064a\u0650\u062a",
+      "name": "الْمُقِيتُ",
       "transliteration": "Аль-Мукит",
       "translation": "Обеспечивающий",
-      "meaning": "Тот, кто дает силу и пропитание каждому творению.",
-      "audio": "muqit.mp3"
+      "meaning": "Обеспечивает творения необходимым и властен над всем.",
+      "audio": "muqit.mp3",
+      "review_source": "4:85",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 40,
-      "name": "\u0627\u0644\u0652\u062d\u0633\u0650\u064a\u0628\u064f",
+      "name": "الْحَسِيبُ",
       "transliteration": "Аль-Хасиб",
-      "translation": "Считающий",
-      "meaning": "Тот, кто ведет счет и достаточен для Своих рабов.",
-      "audio": "hasib.mp3"
+      "translation": "Достаточный и Ведущий счёт",
+      "meaning": "Достаточен для рабов и учитывает их дела.",
+      "audio": "hasib.mp3",
+      "review_source": "4:6;33:39",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 41,
-      "name": "\u0627\u0644\u0652\u062c\u064e\u0644\u0650\u064a\u0644\u064f",
+      "name": "الْجَلِيلُ",
       "transliteration": "Аль-Джалиль",
       "translation": "Величественный",
-      "meaning": "Тот, кто обладает величием и могуществом.",
-      "audio": "jalil.mp3"
+      "meaning": "Ему принадлежит величие.",
+      "audio": "jalil.mp3",
+      "review_source": "55:27 (смысл)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 42,
-      "name": "\u0627\u0644\u0652\u0643\u064e\u0631\u0650\u064a\u0645\u064f",
+      "name": "الْكَرِيمُ",
       "transliteration": "Аль-Карим",
       "translation": "Щедрый",
-      "meaning": "Тот, кто бесконечно щедр и благороден.",
-      "audio": "karim.mp3"
+      "meaning": "Обладает совершенной щедростью.",
+      "audio": "karim.mp3",
+      "review_source": "82:6",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 43,
-      "name": "\u0627\u0644\u0631\u064e\u0651\u0642\u0650\u064a\u0628\u064f",
+      "name": "الرَّقِيبُ",
       "transliteration": "Ар-Ракиб",
       "translation": "Наблюдающий",
-      "meaning": "Тот, кто наблюдает за всем и от кого ничто не ускользает.",
-      "audio": "raqib.mp3"
+      "meaning": "Наблюдает за всеми творениями.",
+      "audio": "raqib.mp3",
+      "review_source": "4:1",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 44,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u062c\u0650\u064a\u0628\u064f",
+      "name": "الْمُجِيبُ",
       "transliteration": "Аль-Муджиб",
-      "translation": "Отзывчивый",
-      "meaning": "Тот, кто отвечает на молитвы тех, кто взывает к Нему.",
-      "audio": "mujib.mp3"
+      "translation": "Отвечающий",
+      "meaning": "Отвечает на мольбы по Своей мудрости.",
+      "audio": "mujib.mp3",
+      "review_source": "11:61",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 45,
-      "name": "\u0627\u0644\u0652\u0648\u064e\u0627\u0633\u0650\u0639\u064f",
+      "name": "الْوَاسِعُ",
       "transliteration": "Аль-Васи",
       "translation": "Всеобъемлющий",
-      "meaning": "Тот, чье знание, милость и могущество объемлют все.",
-      "audio": "wasi.mp3"
+      "meaning": "Его знание и милость обширны.",
+      "audio": "wasi.mp3",
+      "review_source": "2:115;7:156",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 46,
-      "name": "\u0627\u0644\u0652\u062d\u064e\u0643\u0650\u064a\u0645\u064f",
+      "name": "الْحَكِيمُ",
       "transliteration": "Аль-Хаким",
-      "translation": "Мудрый",
-      "meaning": "Тот, кто делает все с мудростью и целью.",
-      "audio": "hakim.mp3"
+      "translation": "Премудрый",
+      "meaning": "Его решения и деяния исполнены мудрости.",
+      "audio": "hakim.mp3",
+      "review_source": "2:129",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 47,
-      "name": "\u0627\u0644\u0652\u0648\u064e\u062f\u064f\u0648\u062f\u064f",
+      "name": "الْوَدُودُ",
       "transliteration": "Аль-Вадуд",
       "translation": "Любящий",
-      "meaning": "Тот, кто любит Своих праведных рабов и любим ими.",
-      "audio": "wadud.mp3"
+      "meaning": "Любит Своих праведных рабов.",
+      "audio": "wadud.mp3",
+      "review_source": "11:90;85:14",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 48,
-      "name": "\u0627\u0644\u0652\u0645\u064e\u062c\u0650\u064a\u062f\u064f",
+      "name": "الْمَجِيدُ",
       "transliteration": "Аль-Маджид",
-      "translation": "Славный",
-      "meaning": "Тот, кто восхваляем и обладает совершенной честью.",
-      "audio": "majeed.mp3"
+      "translation": "Преславный",
+      "meaning": "Обладает совершенной славой и величием.",
+      "audio": "majeed.mp3",
+      "review_source": "11:73",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 49,
-      "name": "\u0627\u0644\u0652\u0628\u064e\u0627\u0639\u0650\u062b\u064f",
+      "name": "الْبَاعِثُ",
       "transliteration": "Аль-Баис",
       "translation": "Воскрешающий",
-      "meaning": "Тот, кто воскресит людей после смерти.",
-      "audio": "baith.mp3"
+      "meaning": "Воскресит умерших.",
+      "audio": "baith.mp3",
+      "review_source": "22:7 (действие)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 50,
-      "name": "\u0627\u0644\u0634\u064e\u0651\u0647\u0650\u064a\u062f\u064f",
+      "name": "الشَّهِيدُ",
       "transliteration": "Аш-Шахид",
       "translation": "Свидетель",
-      "meaning": "Тот, кто свидетельствует обо всем и от кого ничто не скрыто.",
-      "audio": "shahid.mp3"
+      "meaning": "Свидетель всего сущего.",
+      "audio": "shahid.mp3",
+      "review_source": "22:17",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 51,
-      "name": "\u0627\u0644\u0652\u062d\u064e\u0642\u064f\u0651",
+      "name": "الْحَقُّ",
       "transliteration": "Аль-Хакк",
-      "translation": "Истина",
-      "meaning": "Тот, кто является Абсолютной Истиной и чье существование неоспоримо.",
-      "audio": "haqq.mp3"
+      "translation": "Истинный",
+      "meaning": "Он есть Истина; Его обещание истинно.",
+      "audio": "haqq.mp3",
+      "review_source": "22:6",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 52,
-      "name": "\u0627\u0644\u0652\u0648\u064e\u0643\u0650\u064a\u0644\u064f",
+      "name": "الْوَكِيلُ",
       "transliteration": "Аль-Вакиль",
       "translation": "Попечитель",
-      "meaning": "Тот, на кого полагаются и кто заботится о делах наилучшим образом.",
-      "audio": "wakil.mp3"
+      "meaning": "На Него полагаются; Он распоряжается делами творений.",
+      "audio": "wakil.mp3",
+      "review_source": "39:62",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 53,
-      "name": "\u0627\u0644\u0652\u0642\u064e\u0648\u0650\u064a\u064f\u0651",
+      "name": "الْقَوِيُّ",
       "transliteration": "Аль-Кави",
-      "translation": "Сильный",
-      "meaning": "Тот, кто обладает совершенной силой.",
-      "audio": "qawi.mp3"
+      "translation": "Всесильный",
+      "meaning": "Обладает совершенной силой.",
+      "audio": "qawi.mp3",
+      "review_source": "42:19",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 54,
-      "name": "\u0627\u0644\u0652\u0645\u064e\u062a\u0650\u064a\u0646\u064f",
+      "name": "الْمَتِينُ",
       "transliteration": "Аль-Матин",
       "translation": "Непоколебимый",
-      "meaning": "Тот, чья сила непоколебима.",
-      "audio": "matin.mp3"
+      "meaning": "Обладает совершенной и непреодолимой силой.",
+      "audio": "matin.mp3",
+      "review_source": "51:58",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 55,
-      "name": "\u0627\u0644\u0652\u0648\u064e\u0644\u0650\u064a\u064f\u0651",
+      "name": "الْوَلِيُّ",
       "transliteration": "Аль-Вали",
       "translation": "Покровитель",
-      "meaning": "Друг и Покровитель верующих.",
-      "audio": "waliy.mp3"
+      "meaning": "Покровительствует верующим.",
+      "audio": "waliy.mp3",
+      "review_source": "42:28",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 56,
-      "name": "\u0627\u0644\u0652\u062d\u064e\u0645\u0650\u064a\u062f\u064f",
+      "name": "الْحَمِيدُ",
       "transliteration": "Аль-Хамид",
       "translation": "Достохвальный",
-      "meaning": "Тот, кому принадлежит вся хвала.",
-      "audio": "hamid.mp3"
+      "meaning": "Достоин всякой хвалы.",
+      "audio": "hamid.mp3",
+      "review_source": "42:28",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 57,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u062d\u0652\u0635\u0650\u064a",
+      "name": "الْمُحْصِي",
       "transliteration": "Аль-Мухси",
-      "translation": "Учитывающий",
-      "meaning": "Тот, кто знает количество и меру всего.",
-      "audio": "muhsi.mp3"
+      "translation": "Исчисляющий",
+      "meaning": "Всё исчислил и охватил знанием.",
+      "audio": "muhsi.mp3",
+      "review_source": "72:28 (действие)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 58,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u0628\u0652\u062f\u0650\u0626\u064f",
+      "name": "الْمُبْدِئُ",
       "transliteration": "Аль-Мубди",
-      "translation": "Начинающий",
-      "meaning": "Тот, кто создает с самого начала.",
-      "audio": "mubdi.mp3"
+      "translation": "Начинающий творение",
+      "meaning": "Первоначально создаёт творения.",
+      "audio": "mubdi.mp3",
+      "review_source": "85:13 (действие)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 59,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u0639\u0650\u064a\u062f\u064f",
+      "name": "الْمُعِيدُ",
       "transliteration": "Аль-Муид",
       "translation": "Возвращающий",
-      "meaning": "Тот, кто возвращает жизнь после смерти.",
-      "audio": "muid.mp3"
+      "meaning": "Воссоздаёт творения после смерти.",
+      "audio": "muid.mp3",
+      "review_source": "85:13 (действие)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 60,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u062d\u0652\u064a\u0650\u064a",
+      "name": "الْمُحْيِي",
       "transliteration": "Аль-Мухйи",
       "translation": "Оживляющий",
-      "meaning": "Тот, кто дает жизнь.",
-      "audio": "muhyi.mp3"
+      "meaning": "Дарует жизнь и оживляет умерших.",
+      "audio": "muhyi.mp3",
+      "review_source": "30:50 (форма в контексте)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 61,
-      "name": "\u0627\u064e\u0644\u0652\u0645\u064f\u0645\u0650\u064a\u062a\u064f",
+      "name": "اَلْمُمِيتُ",
       "transliteration": "Аль-Мумит",
       "translation": "Умерщвляющий",
-      "meaning": "Тот, кто дает смерть.",
-      "audio": "mumit.mp3"
+      "meaning": "Дарует смерть согласно Своей мудрости.",
+      "audio": "mumit.mp3",
+      "review_source": "57:2 (действие)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 62,
-      "name": "\u0627\u0644\u0652\u062d\u064e\u064a\u064f\u0651",
+      "name": "الْحَيُّ",
       "transliteration": "Аль-Хайй",
-      "translation": "Живой",
-      "meaning": "Тот, кто вечно жив.",
-      "audio": "hayy.mp3"
+      "translation": "Вечно Живой",
+      "meaning": "Обладает совершенной жизнью и не умирает.",
+      "audio": "hayy.mp3",
+      "review_source": "25:58",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 63,
-      "name": "\u0627\u0644\u0652\u0642\u064e\u064a\u064f\u0651\u0648\u0645\u064f",
+      "name": "الْقَيُّومُ",
       "transliteration": "Аль-Кайюм",
-      "translation": "Самосущий",
-      "meaning": "Тот, кто зависит только от Себя и от кого зависит все.",
-      "audio": "qayyum.mp3"
+      "translation": "Самосущий и Поддерживающий всё",
+      "meaning": "Ни в ком не нуждается; всё нуждается в Нём.",
+      "audio": "qayyum.mp3",
+      "review_source": "2:255",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 64,
-      "name": "\u0627\u0644\u0652\u0648\u064e\u0627\u062c\u0650\u062f\u064f",
+      "name": "الْوَاجِدُ",
       "transliteration": "Аль-Ваджид",
-      "translation": "Богатый",
-      "meaning": "Тот, кто обладает всем и кому ничего не нужно.",
-      "audio": "wajid.mp3"
+      "translation": "Не испытывающий нужды",
+      "meaning": "Не нуждается ни в чём.",
+      "audio": "wajid.mp3",
+      "review_source": "35:15 (смысл, не имя)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 65,
-      "name": "\u0627\u0644\u0652\u0645\u064e\u0627\u062c\u0650\u062f\u064f",
+      "name": "الْمَاجِدُ",
       "transliteration": "Аль-Маджид",
-      "translation": "Благородный",
-      "meaning": "Тот, кто благороден и велик.",
-      "audio": "majid.mp3"
+      "translation": "Преславный",
+      "meaning": "Обладает совершенной славой.",
+      "audio": "majid.mp3",
+      "review_source": "11:73 (иная форма имени)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 66,
-      "name": "\u0627\u0644\u0652\u0648\u0627\u062d\u0650\u062f\u064f",
+      "name": "الْوَاحِدُ",
       "transliteration": "Аль-Вахид",
       "translation": "Единственный",
-      "meaning": "Тот, кто Един в Своей сущности и атрибутах.",
-      "audio": "wahid.mp3"
+      "meaning": "Нет равного Ему и сотоварища.",
+      "audio": "wahid.mp3",
+      "review_source": "13:16",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 67,
-      "name": "\u0627\u064e\u0644\u0627\u064e\u062d\u064e\u062f\u064f",
+      "name": "الْأَحَدُ",
       "transliteration": "Аль-Ахад",
       "translation": "Единый",
-      "meaning": "Тот, кто уникален и неделим.",
-      "audio": "ahad.mp3"
+      "meaning": "Един и нет никого подобного Ему.",
+      "audio": "ahad.mp3",
+      "review_source": "112:1-4",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 68,
-      "name": "\u0627\u0644\u0635\u064e\u0651\u0645\u064e\u062f\u064f",
+      "name": "الصَّمَدُ",
       "transliteration": "Ас-Самад",
-      "translation": "Вечный",
-      "meaning": "Тот, к кому все обращаются, и Он не нуждается ни в ком.",
-      "audio": "samad.mp3"
+      "translation": "Самодостаточный",
+      "meaning": "Все нуждаются в Нём, а Он ни в ком не нуждается.",
+      "audio": "samad.mp3",
+      "review_source": "112:2",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 69,
-      "name": "\u0627\u0644\u0652\u0642\u064e\u0627\u062f\u0650\u0631\u064f",
+      "name": "الْقَادِرُ",
       "transliteration": "Аль-Кадир",
-      "translation": "Могучий",
-      "meaning": "Тот, кто может сделать все, что пожелает.",
-      "audio": "qadir.mp3"
+      "translation": "Всемогущий",
+      "meaning": "Властен над всякой вещью.",
+      "audio": "qadir.mp3",
+      "review_source": "6:65",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 70,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u0642\u0652\u062a\u064e\u062f\u0650\u0631\u064f",
+      "name": "الْمُقْتَدِرُ",
       "transliteration": "Аль-Муктадир",
-      "translation": "Всемогущий",
-      "meaning": "Тот, чье могущество абсолютно.",
-      "audio": "muqtadir.mp3"
+      "translation": "Всевластный",
+      "meaning": "Обладает совершенным могуществом.",
+      "audio": "muqtadir.mp3",
+      "review_source": "54:55",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 71,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u0642\u064e\u062f\u0650\u0651\u0645\u064f",
+      "name": "الْمُقَدِّمُ",
       "transliteration": "Аль-Мукаддим",
-      "translation": "Выдвигающий вперед",
-      "meaning": "Тот, кто выдвигает вперед того, кого пожелает.",
-      "audio": "muqaddim.mp3"
+      "translation": "Выдвигающий вперёд",
+      "meaning": "Выдвигает вперёд кого пожелает по Своей мудрости.",
+      "audio": "muqaddim.mp3",
+      "review_source": "Бухари 1120;Муслим 771",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 72,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u0624\u064e\u062e\u0650\u0651\u0631\u064f",
+      "name": "الْمُؤَخِّرُ",
       "transliteration": "Аль-Муаххир",
       "translation": "Отодвигающий",
-      "meaning": "Тот, кто задерживает того, кого пожелает.",
-      "audio": "muakhkhir.mp3"
+      "meaning": "Отодвигает кого пожелает по Своей мудрости.",
+      "audio": "muakhkhir.mp3",
+      "review_source": "Бухари 1120;Муслим 771",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 73,
-      "name": "\u0627\u0644\u0623\u0648\u064e\u0651\u0644\u064f",
+      "name": "الْأَوَّلُ",
       "transliteration": "Аль-Авваль",
       "translation": "Первый",
-      "meaning": "Тот, у кого нет начала.",
-      "audio": "awwal.mp3"
+      "meaning": "До Него не было ничего.",
+      "audio": "awwal.mp3",
+      "review_source": "57:3;Муслим 2713",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 74,
-      "name": "\u0627\u0644\u0622\u062e\u0650\u0631\u064f",
+      "name": "الْآخِرُ",
       "transliteration": "Аль-Ахир",
       "translation": "Последний",
-      "meaning": "Тот, у кого нет конца.",
-      "audio": "akhir.mp3"
+      "meaning": "После Него нет ничего.",
+      "audio": "akhir.mp3",
+      "review_source": "57:3;Муслим 2713",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 75,
-      "name": "\u0627\u0644\u0638\u064e\u0651\u0627\u0647\u0650\u0631\u064f",
+      "name": "الظَّاهِرُ",
       "transliteration": "Аз-Захир",
       "translation": "Явный",
-      "meaning": "Тот, чье существование очевидно через Его творения.",
-      "audio": "zahir.mp3"
+      "meaning": "Нет ничего выше Него.",
+      "audio": "zahir.mp3",
+      "review_source": "57:3;Муслим 2713",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 76,
-      "name": "\u0627\u0644\u0652\u0628\u064e\u0627\u0637\u0650\u0646\u064f",
+      "name": "الْبَاطِنُ",
       "transliteration": "Аль-Батин",
-      "translation": "Скрытый",
-      "meaning": "Тот, кто скрыт от взора и знает тайны.",
-      "audio": "batin.mp3"
+      "translation": "Сокровенный",
+      "meaning": "Нет ничего ближе Него, согласно формулировке хадиса; ничто не скрыто от Его знания.",
+      "audio": "batin.mp3",
+      "review_source": "57:3;Муслим 2713",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 77,
-      "name": "\u0627\u0644\u0652\u0648\u064e\u0627\u0644\u0650\u064a",
+      "name": "الْوَالِي",
       "transliteration": "Аль-Вали",
-      "translation": "Правитель",
-      "meaning": "Тот, кто управляет всем.",
-      "audio": "wali.mp3"
+      "translation": "Управляющий",
+      "meaning": "Управляет делами творений.",
+      "audio": "wali.mp3",
+      "review_source": "13:2 (действие)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 78,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u062a\u064e\u0639\u064e\u0627\u0644\u0650\u064a",
+      "name": "الْمُتَعَالِي",
       "transliteration": "Аль-Мутаали",
-      "translation": "Высочайший",
-      "meaning": "Тот, кто выше любых недостатков.",
-      "audio": "muta_ali.mp3"
+      "translation": "Превознесённый",
+      "meaning": "Превыше всякого недостатка.",
+      "audio": "muta_ali.mp3",
+      "review_source": "13:9",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 79,
-      "name": "\u0627\u0644\u0652\u0628\u064e\u0631\u064f\u0651",
+      "name": "الْبَرُّ",
       "transliteration": "Аль-Барр",
       "translation": "Благостный",
-      "meaning": "Тот, кто является источником всего добра.",
-      "audio": "barr.mp3"
+      "meaning": "Проявляет благость к Своим рабам.",
+      "audio": "barr.mp3",
+      "review_source": "52:28",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 80,
-      "name": "\u0627\u0644\u062a\u064e\u0651\u0648\u064e\u0627\u0628\u064f",
+      "name": "التَّوَّابُ",
       "transliteration": "Ат-Тавваб",
       "translation": "Принимающий покаяние",
-      "meaning": "Тот, кто принимает покаяние рабов.",
-      "audio": "tawwab.mp3"
+      "meaning": "Принимает покаяние и дарует возможность покаяться.",
+      "audio": "tawwab.mp3",
+      "review_source": "2:37",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 81,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u0646\u0652\u062a\u064e\u0642\u0650\u0645\u064f",
+      "name": "الْمُنْتَقِمُ",
       "transliteration": "Аль-Мунтаким",
-      "translation": "Мстящий",
-      "meaning": "Тот, кто наказывает злодеев по справедливости.",
-      "audio": "muntaqim.mp3"
+      "translation": "Воздающий за злодеяния",
+      "meaning": "Воздаёт за преступления по справедливости.",
+      "audio": "muntaqim.mp3",
+      "review_source": "32:22 (форма множественного числа)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 82,
-      "name": "\u0627\u0644\u0639\u064e\u0641\u064f\u0648\u064f\u0651",
+      "name": "العَفُوُّ",
       "transliteration": "Аль-Афувв",
-      "translation": "Прощающий",
-      "meaning": "Тот, кто прощает и стирает грехи.",
-      "audio": "afuw.mp3"
+      "translation": "Стирающий грехи",
+      "meaning": "Прощает и стирает грехи.",
+      "audio": "afuw.mp3",
+      "review_source": "4:43",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 83,
-      "name": "\u0627\u0644\u0631\u064e\u0651\u0624\u064f\u0648\u0641\u064f",
+      "name": "الرَّؤُوفُ",
       "transliteration": "Ар-Рауф",
       "translation": "Сострадательный",
-      "meaning": "Тот, кто мягок и милосерден.",
-      "audio": "rauf.mp3"
+      "meaning": "Проявляет великую милость к рабам.",
+      "audio": "rauf.mp3",
+      "review_source": "2:143",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 84,
-      "name": "\u0645\u064e\u0627\u0644\u0650\u0643\u064f \u0627\u0644\u0652\u0645\u064f\u0644\u0652\u0643\u0650",
+      "name": "مَالِكُ الْمُلْكِ",
       "transliteration": "Малик-уль-Мульк",
-      "translation": "Владыка Царствия",
-      "meaning": "Абсолютный владелец всего.",
-      "audio": "malik_ul_mulk.mp3"
+      "translation": "Владыка всей власти",
+      "meaning": "Дарует и отнимает власть по Своей воле.",
+      "audio": "malik_ul_mulk.mp3",
+      "review_source": "3:26",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 85,
-      "name": "\u0630\u064f\u0648\u0627\u0644\u0652\u062c\u064e\u0644\u0627\u064e\u0644\u0650 \u0648\u064e\u0627\u0644\u0625\u0643\u0652\u0631\u064e\u0627\u0645\u0650",
+      "name": "ذُو الْجَلَالِ وَالْإِكْرَامِ",
       "transliteration": "Зуль-Джаляли валь-Икрам",
-      "translation": "Обладатель Величия и Щедрости",
-      "meaning": "Тот, кто обладает величием и честью.",
-      "audio": "dhu_l_jalali_wal_ikram.mp3"
+      "translation": "Обладатель величия и почёта",
+      "meaning": "Ему принадлежит совершенное величие и почёт.",
+      "audio": "dhu_l_jalali_wal_ikram.mp3",
+      "review_source": "55:27;55:78",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 86,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u0642\u0652\u0633\u0650\u0637\u064f",
+      "name": "الْمُقْسِطُ",
       "transliteration": "Аль-Муксит",
       "translation": "Справедливый",
-      "meaning": "Тот, кто устанавливает справедливость.",
-      "audio": "muqsit.mp3"
+      "meaning": "Судит по справедливости и никого не притесняет.",
+      "audio": "muqsit.mp3",
+      "review_source": "3:18 (смысл)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 87,
-      "name": "\u0627\u0644\u0652\u062c\u064e\u0627\u0645\u0650\u0639\u064f",
+      "name": "الْجَامِعُ",
       "transliteration": "Аль-Джами",
       "translation": "Собирающий",
-      "meaning": "Тот, кто соберет людей в Судный день.",
-      "audio": "jami.mp3"
+      "meaning": "Соберёт людей в День воскресения.",
+      "audio": "jami.mp3",
+      "review_source": "3:9 (форма в контексте)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 88,
-      "name": "\u0627\u0644\u0652\u063a\u064e\u0646\u0650\u064a\u064f\u0651",
+      "name": "الْغَنِيُّ",
       "transliteration": "Аль-Гани",
-      "translation": "Богатый",
-      "meaning": "Тот, кто независим и богат.",
-      "audio": "ghaniy.mp3"
+      "translation": "Самодостаточный",
+      "meaning": "Не нуждается в творениях.",
+      "audio": "ghaniy.mp3",
+      "review_source": "35:15",
+      "review_status": "candidate_reference_not_independently_verified"
     },
     {
       "number": 89,
-      "name": "\u0627\u0644\u0652\u0645\u064f\u063a\u0652\u0646\u0650\u064a",
+      "name": "الْمُغْنِي",
       "transliteration": "Аль-Мугни",
       "translation": "Обогащающий",
-      "meaning": "Тот, кто дает богатство тому, кому пожелает.",
-      "audio": "mughni.mp3"
+      "meaning": "Дарует достаток кому пожелает.",
+      "audio": "mughni.mp3",
+      "review_source": "53:48 (действие)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 90,
-      "name": "\u0627\u064e\u0644\u0652\u0645\u064e\u0627\u0646\u0650\u0639\u064f",
+      "name": "اَلْمَانِعُ",
       "transliteration": "Аль-Мани",
-      "translation": "Предотвращающий",
-      "meaning": "Тот, кто предотвращает зло и вред.",
-      "audio": "mani.mp3"
+      "translation": "Удерживающий",
+      "meaning": "Никто не может дать то, что Он удержал.",
+      "audio": "mani.mp3",
+      "review_source": "Бухари 844 (действие)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 91,
-      "name": "\u0627\u0644\u0636\u064e\u0651\u0627\u0631\u064e\u0651",
+      "name": "الضَّارُّ",
       "transliteration": "Ад-Дарр",
-      "translation": "Вредящий",
-      "meaning": "Тот, кто дает испытания и вред согласно Своей мудрости.",
-      "audio": "darr.mp3"
+      "translation": "Допускающий вред",
+      "meaning": "Никакой вред не постигает без Его дозволения.",
+      "audio": "darr.mp3",
+      "review_source": "10:107 (смысл)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 92,
-      "name": "\u0627\u0644\u0646\u064e\u0651\u0627\u0641\u0650\u0639\u064f",
+      "name": "النَّافِعُ",
       "transliteration": "Ан-Нафи",
-      "translation": "Благотворящий",
-      "meaning": "Тот, кто дает пользу и добро.",
-      "audio": "nafi.mp3"
+      "translation": "Дарующий пользу",
+      "meaning": "Дарует благо и пользу по Своей воле.",
+      "audio": "nafi.mp3",
+      "review_source": "10:107 (смысл)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 93,
-      "name": "\u0627\u0644\u0646\u064f\u0651\u0648\u0631\u064f",
+      "name": "النُّورُ",
       "transliteration": "Ан-Нур",
       "translation": "Свет",
-      "meaning": "Тот, кто освещает небеса и землю.",
-      "audio": "nur.mp3"
+      "meaning": "Аллах — Свет небес и земли; толкование требует учёта тафсира.",
+      "audio": "nur.mp3",
+      "review_source": "24:35",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 94,
-      "name": "\u0627\u0644\u0652\u0647\u064e\u0627\u062f\u0650\u064a",
+      "name": "الْهَادِي",
       "transliteration": "Аль-Хади",
       "translation": "Наставляющий",
-      "meaning": "Тот, кто наставляет на прямой путь.",
-      "audio": "hadi.mp3"
+      "meaning": "Наставляет на прямой путь кого пожелает.",
+      "audio": "hadi.mp3",
+      "review_source": "25:31 (форма в контексте)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 95,
-      "name": "\u0627\u0644\u0652\u0628\u064e\u062f\u0650\u064a\u0639\u064f",
+      "name": "الْبَدِيعُ",
       "transliteration": "Аль-Бади",
-      "translation": "Первосоздатель",
-      "meaning": "Тот, кто создает без предшествующего примера.",
-      "audio": "badi.mp3"
+      "translation": "Создающий без образца",
+      "meaning": "Создал небеса и землю без предшествующего образца.",
+      "audio": "badi.mp3",
+      "review_source": "2:117 (форма в контексте)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 96,
-      "name": "\u0627\u064e\u0644\u0652\u0628\u064e\u0627\u0642\u0650\u064a",
+      "name": "اَلْبَاقِي",
       "transliteration": "Аль-Баки",
       "translation": "Вечный",
-      "meaning": "Тот, кто остается навсегда.",
-      "audio": "baqi.mp3"
+      "meaning": "Не исчезает и не умирает.",
+      "audio": "baqi.mp3",
+      "review_source": "55:27 (смысл)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 97,
-      "name": "\u0627\u0644\u0652\u0648\u064e\u0627\u0631\u0650\u062b\u064f",
+      "name": "الْوَارِثُ",
       "transliteration": "Аль-Варис",
-      "translation": "Наследник",
-      "meaning": "Тот, кто остается, когда все исчезает.",
-      "audio": "warith.mp3"
+      "translation": "Наследующий",
+      "meaning": "Всё возвращается к Нему, и Он остаётся.",
+      "audio": "warith.mp3",
+      "review_source": "15:23 (форма множественного числа)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 98,
-      "name": "\u0627\u0644\u0631\u064e\u0651\u0634\u0650\u064a\u062f\u064f",
+      "name": "الرَّشِيدُ",
       "transliteration": "Ар-Рашид",
-      "translation": "Правильный",
-      "meaning": "Тот, кто направляет к добру и истине.",
-      "audio": "rashid.mp3"
+      "translation": "Наставляющий к верному",
+      "meaning": "Наставляет на прямой путь.",
+      "audio": "rashid.mp3",
+      "review_source": "42:52 (смысл, не имя)",
+      "review_status": "requires_scholarly_review"
     },
     {
       "number": 99,
-      "name": "\u0627\u0644\u0635\u064e\u0651\u0628\u064f\u0648\u0631\u064f",
+      "name": "الصَّبُورُ",
       "transliteration": "Ас-Сабур",
-      "translation": "Терпеливый",
-      "meaning": "Тот, кто бесконечно терпелив.",
-      "audio": "sabur.mp3"
+      "translation": "Долготерпеливый",
+      "meaning": "Не спешит наказывать за причиняемое Ему оскорбление.",
+      "audio": "sabur.mp3",
+      "review_source": "Бухари 6099 (описание)",
+      "review_status": "requires_scholarly_review"
     }
   ],
   "total": 99,
   "language": "Russian",
   "language_code": "ru",
   "title": "99 Имен Аллаха",
-  "arabic_title": "\u0623\u0633\u0645\u0627\u0621 \u0627\u0644\u0644\u0647 \u0627\u0644\u062d\u0633\u0646\u0649",
-  "description": "Краткое изложение 99 имен Аллаха (Асма уль-Хусна) согласно исламской традиции.",
-  "recitation_benefits": "Чтение и понимание этих имен приближает верующего к Аллаху и является формой поклонения.",
-  "hadith": "Пророк Мухаммад (мир ему и благословение) сказал: \"У Аллаха девяносто девять имен, сто без одного. Тот, кто запомнит их (и будет действовать в соответствии с ними), войдет в Рай.\" (Бухари и Муслим)"
+  "arabic_title": "أسماء الله الحسنى",
+  "description": "Традиционный перечень 99 имён. Достоверность конкретного перечисления спорна. Проверочная редакция, не для публикации.",
+  "recitation_benefits": "Коран 7:180 призывает обращаться к Аллаху посредством Его прекрасных имён.",
+  "hadith": "У Аллаха девяносто девять имён, сто без одного; кто их исчислит, войдёт в Рай (смысл хадиса: аль-Бухари 6410, Муслим 2677). Достоверные версии не перечисляют имена."
 }

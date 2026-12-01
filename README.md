@@ -44,6 +44,17 @@ Recommended loop:
 - `/random`, `1-99`, and `N M` are primarily for exploration; learning behavior can depend on the current mode (Guided/Free).
 - Reminders can be enabled/disabled and configured in `/settings` (interval and time window).
 
+
+## Благодарность автору / Credits
+
+Проект «Асма 99» создан на основе открытого проекта [Asma ul-Husna Bot](https://github.com/aliskhannn/asma-ul-husna-bot) (v1.0.1), разработанного Aliskhan Khutiev.
+
+Оригинальный исходный код распространяется под лицензией MIT. Текущая версия адаптирована и доработана в рамках проекта «Асма 99».
+
+Выражаем благодарность автору за его труд и вклад в изучение прекрасных имён Аллаха. Джазакаллаху хайран!
+
+Original author: Aliskhan Khutiev. Original copyright and MIT license are retained in [LICENSE](LICENSE).
+
 ## License
 
 This project is licensed under the MIT License. See `LICENSE` for details.
